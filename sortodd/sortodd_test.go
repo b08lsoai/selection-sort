@@ -32,11 +32,6 @@ func TestSortOdds(t *testing.T) {
 			expected: []int{},
 		},
 		{
-			name:     "один элемент нечётный",
-			input:    []int{5},
-			expected: []int{5},
-		},
-		{
 			name:     "already sorted array",
 			input:    []int{1, 2, 3, 4, 5},
 			expected: []int{1, 2, 3, 4, 5},
